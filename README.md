@@ -26,34 +26,3 @@ Assignment 01 (Python Fundamentals): a Jupyter notebook that helps a small coffe
 **Free cookie:** the customer answers `yes` to the loyalty question and the total before discount is over $10.
 
 **Loyalty points:** 10 points for each consecutive visit day.
-
-## Requirements
-
-- Python 3.6 or later
-- Jupyter Notebook, JupyterLab, VS Code or Google Colab
-- No third-party Python libraries
-
-## How to run
-
-1. Open `_The_Coffee_Nook__System.ipynb`.
-2. Run the cells in order from top to bottom, as later cells use earlier variables.
-3. Answer the prompts:
-   - Number of coffees (a whole number)
-   - Loyalty membership (`yes` or `no`, in lowercase)
-   - Table number
-
-## Example
-
-For an order of 9 coffees:
-
-| Item | Amount |
-|---|---|
-| Subtotal | $31.50 |
-| Tax (8%) | $2.52 |
-| Total | $34.02 |
-| Discount | $2.00 |
-| **Amount to pay** | **$32.02** |
-
-## Output file
-
-Part 6 creates `daily_sales.txt` in the working directory and overwrites it on each run. The sales figure ($150.50) is a fixed sample value.
